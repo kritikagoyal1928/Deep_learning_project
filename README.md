@@ -1,6 +1,6 @@
-⚡ Power Plant Energy Prediction Using Deep Learning (PyTorch)
+# Power Plant Energy Prediction Using Deep Learning (PyTorch)
 
-📌 Project Overview
+📌 **Project Overview**
 
 This project focuses on predicting electrical power output (PE) from a Combined Cycle Power Plant using Artificial Neural Networks (ANN) implemented with PyTorch.
 
@@ -8,13 +8,13 @@ The model uses environmental and operational variables, including ambient temper
 
 The objective is to build, train, and evaluate a deep learning regression model that accurately estimates power generation based on changing environmental conditions.
 
-🎯 Problem Statement
+🎯 **Problem Statement**
 
 Electrical power generation in combined cycle power plants is influenced by several environmental factors. Accurately predicting power output can help improve operational planning, performance monitoring, and energy management.
 
 This project uses supervised learning to understand the relationship between four input variables and electrical power output.
 
-📊 Dataset Description
+📊 **Dataset Description**
 
 The dataset contains 9,568 observations and 5 columns.
 
@@ -30,7 +30,7 @@ PE	Electrical Power Output	Target
 * Target variable: 1
 * Missing values: None
 
-🛠️ Technologies & Libraries
+🛠️ **Technologies & Libraries**
 
 * Python
 * Pandas – Data manipulation
@@ -39,7 +39,7 @@ PE	Electrical Power Output	Target
 * Scikit-learn – Data preprocessing, train-test split, and evaluation
 * PyTorch – Artificial Neural Network development
 
-⚙️ Project Workflow
+⚙️ **Project Workflow**
 
 1. Data Loading and Exploration
 
@@ -100,7 +100,7 @@ Evaluated the trained model using:
 * Mean Squared Error (MSE)
 * R² Score
 
-📈 Model Performance
+📈 **Model Performance**
 
 The model achieved the following results:
 
@@ -115,7 +115,7 @@ Interpretation:
 * The R² score of 0.938 indicates that the model explains approximately 93.77% of the variance in electrical power output on the test dataset.
 * The similar training and testing performance suggests good generalization.
 
-📉 Training and Validation Loss
+📉 **Training and Validation Loss**
 
 The training and validation losses were monitored across 100 epochs.
 
@@ -123,22 +123,23 @@ The model showed substantial loss reduction during the initial training epochs, 
 
 The best model checkpoint was retained based on validation loss.
 
-🔍 Actual vs. Predicted Values
+🔍 **Actual vs. Predicted Values**
 
 The model generated predictions on the test dataset and compared them against actual electrical power output values.
 
 This comparison helped assess how closely the ANN predictions matched real observations.
 
-📁 Project Structure
+📁 **Project Structure**
 
+```text
 Power-Plant-Energy-Prediction/
 │
 ├── powerplant_data.csv
 ├── power_plant_prediction.ipynb
 ├── best_model.pt
 └── README.md
-
-🚀 How to Run the Project
+``` 
+🚀 **How to Run the Project**
 
 1. Clone the repository
 
@@ -160,7 +161,7 @@ jupyter notebook
 
 Open power_plant_prediction.ipynb and execute the cells sequentially.
 
-💡 Key Learnings
+💡 **Key Learnings**
 
 * Implemented an end-to-end deep learning regression workflow.
 * Worked with PyTorch tensors, TensorDataset, and DataLoader.
@@ -170,7 +171,7 @@ Open power_plant_prediction.ipynb and execute the cells sequentially.
 * Implemented model checkpointing based on validation loss.
 * Evaluated regression performance using MSE and R².
 
-🔮 Future Improvements
+🔮 **Future Improvements**
 
 * Experiment with different ANN architectures and hidden layer sizes.
 * Perform hyperparameter tuning.
@@ -179,7 +180,6 @@ Open power_plant_prediction.ipynb and execute the cells sequentially.
 * Experiment with learning rate scheduling.
 * Deploy the trained model through a REST API for real-time predictions.
 
-⸻
 
 Project Category: Deep Learning | Artificial Neural Networks | Regression | Predictive Modeling
 
